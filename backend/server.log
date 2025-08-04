@@ -1,0 +1,15 @@
+nohup: ignoring input
+ * Serving Flask app 'main'
+ * Debug mode: on
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://169.254.0.21:5000
+[33mPress CTRL+C to quit[0m
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 158-562-809
+127.0.0.1 - - [03/Aug/2025 17:21:01] "GET /api/scraper/health HTTP/1.1" 200 -
+127.0.0.1 - - [03/Aug/2025 17:21:23] "GET /api/scraper/search?q=notebook&pages=1 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Aug/2025 17:21:49] "GET /api/scraper/search?q=notebook&pages=1&selenium=true HTTP/1.1" 200 -
+127.0.0.1 - - [03/Aug/2025 17:30:20] "GET /api/scraper/search?q=notebook&pages=1 HTTP/1.1" 200 -

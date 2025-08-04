@@ -1,0 +1,71 @@
+nohup: ignoring input
+
+> amazon-scraper-frontend@0.0.0 dev /home/ubuntu/amazon-scraper-frontend
+> vite --host
+
+Port 5173 is in use, trying another one...
+
+  VITE v6.3.5  ready in 580 ms
+
+  ➜  Local:   http://localhost:5174/
+  ➜  Network: http://169.254.0.21:5174/
+9:51:26 AM [vite] vite.config.js changed, restarting server...
+9:51:26 AM [vite] (client) page reload components.json
+9:51:26 AM [vite] (client) page reload eslint.config.js
+9:51:26 AM [vite] (client) page reload index.html
+9:51:26 AM [vite] (client) page reload jsconfig.json
+9:51:26 AM [vite] (client) page reload package.json
+9:51:26 AM [vite] (client) hmr update /src/App.css
+9:51:26 AM [vite] (client) hmr update /src/App.jsx
+9:51:26 AM [vite] (client) hmr update /src/index.css
+9:51:26 AM [vite] (client) page reload src/main.jsx
+9:51:26 AM [vite] (client) page reload src/assets/react.svg
+9:51:26 AM [vite] (client) page reload src/components/ui/accordion.jsx
+9:51:26 AM [vite] (client) page reload src/components/ui/alert-dialog.jsx
+9:51:26 AM [vite] (client) page reload src/components/ui/alert.jsx
+9:51:26 AM [vite] (client) page reload src/components/ui/aspect-ratio.jsx
+9:51:26 AM [vite] (client) page reload src/components/ui/avatar.jsx
+9:51:26 AM [vite] (client) hmr update /src/components/ui/badge.jsx
+9:51:26 AM [vite] (client) page reload src/components/ui/breadcrumb.jsx
+9:51:26 AM [vite] (client) hmr update /src/components/ui/button.jsx
+9:51:26 AM [vite] (client) page reload src/components/ui/calendar.jsx
+9:51:26 AM [vite] (client) hmr update /src/components/ui/card.jsx
+9:51:26 AM [vite] (client) page reload src/components/ui/carousel.jsx
+9:51:26 AM [vite] (client) page reload src/components/ui/chart.jsx
+9:51:26 AM [vite] (client) hmr update /src/components/ui/checkbox.jsx
+9:51:26 AM [vite] (client) page reload src/components/ui/collapsible.jsx
+9:51:26 AM [vite] (client) page reload src/components/ui/command.jsx
+9:51:26 AM [vite] (client) page reload src/components/ui/context-menu.jsx
+9:51:26 AM [vite] (client) page reload src/components/ui/dialog.jsx
+9:51:26 AM [vite] (client) page reload src/components/ui/drawer.jsx
+9:51:26 AM [vite] (client) page reload src/components/ui/dropdown-menu.jsx
+9:51:26 AM [vite] (client) page reload src/components/ui/form.jsx
+9:51:26 AM [vite] (client) page reload src/components/ui/hover-card.jsx
+9:51:26 AM [vite] (client) page reload src/components/ui/input-otp.jsx
+9:51:26 AM [vite] (client) hmr update /src/components/ui/input.jsx
+9:51:26 AM [vite] (client) page reload src/components/ui/label.jsx
+9:51:26 AM [vite] (client) page reload src/components/ui/menubar.jsx
+9:51:26 AM [vite] (client) page reload src/components/ui/navigation-menu.jsx
+9:51:26 AM [vite] (client) page reload src/components/ui/pagination.jsx
+9:51:26 AM [vite] (client) page reload src/components/ui/popover.jsx
+9:51:26 AM [vite] (client) page reload src/components/ui/progress.jsx
+9:51:26 AM [vite] (client) page reload src/components/ui/radio-group.jsx
+9:51:26 AM [vite] (client) page reload src/components/ui/resizable.jsx
+9:51:26 AM [vite] (client) page reload src/components/ui/scroll-area.jsx
+9:51:26 AM [vite] (client) hmr update /src/components/ui/select.jsx
+9:51:26 AM [vite] (client) page reload src/components/ui/separator.jsx
+9:51:26 AM [vite] (client) page reload src/components/ui/sheet.jsx
+9:51:26 AM [vite] (client) page reload src/components/ui/sidebar.jsx
+9:51:26 AM [vite] (client) page reload src/components/ui/skeleton.jsx
+9:51:26 AM [vite] (client) page reload src/components/ui/slider.jsx
+9:51:26 AM [vite] (client) page reload src/components/ui/sonner.jsx
+9:51:26 AM [vite] (client) page reload src/components/ui/switch.jsx
+9:51:26 AM [vite] (client) page reload src/components/ui/table.jsx
+9:51:26 AM [vite] (client) page reload src/components/ui/tabs.jsx
+9:51:26 AM [vite] (client) page reload src/components/ui/textarea.jsx
+9:51:26 AM [vite] (client) page reload src/components/ui/toggle-group.jsx
+9:51:26 AM [vite] (client) page reload src/components/ui/toggle.jsx
+9:51:26 AM [vite] (client) page reload src/components/ui/tooltip.jsx
+9:51:26 AM [vite] (client) page reload src/hooks/use-mobile.js
+9:51:26 AM [vite] (client) page reload src/lib/utils.js
+9:51:26 AM [vite] server restarted.
